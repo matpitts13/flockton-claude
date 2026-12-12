@@ -1,0 +1,11 @@
+{
+  "name": "flockton-claude",
+  "private": true,
+  "type": "module",
+  "description": "Development scripts for the Flockton Claude plugin (the plugin itself is the flockton/ folder and needs no install).",
+  "scripts": {
+    "sync": "node tools/sync-shared.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "engines": { "node": ">=18.3" }
+}

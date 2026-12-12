@@ -1,0 +1,12 @@
+{
+  "name": "flockton",
+  "owner": { "name": "Flockton", "url": "https://flock-ton.ravenburst.com" },
+  "metadata": { "description": "Free tools for small online sellers, from the Flockton apps." },
+  "plugins": [
+    {
+      "name": "flockton",
+      "source": "./flockton",
+      "description": "Packing slips, shipping labels two per sheet, barcode labels, cosmetic ingredient labels, thank-you stickers, white-background photos and a Schedule C expense report."
+    }
+  ]
+}

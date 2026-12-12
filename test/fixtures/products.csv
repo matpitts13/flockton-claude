@@ -1,0 +1,5 @@
+Handle,Title,Option1 Value,Variant SKU,Variant Barcode,Variant Price
+mint-oil,Rosemary Mint Hair Oil,4 oz,RMO-4,012345678905,18
+mint-oil,,8 oz,RMO-8,,30
+butter,Whipped Shea Body Butter — Lavender,Default Title,WSB-LAV,,14.5
+bad,Bad UPC,,X,012345678900,1

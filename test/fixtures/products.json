@@ -1,0 +1,10 @@
+{
+  "shop": {"business": "Juniper Test Co., Dallas, TX", "contact": "example.com/contact"},
+  "products": [
+    {"name": "Rosemary Mint Hair Oil", "size": "4", "unit": "floz", "copies": 2,
+     "ingredients": [{"name": "Rosemary Oil", "amount": "2"}, {"name": "Jojoba Oil", "amount": "60"}, {"name": "Castor Oil", "amount": "35"}, {"name": "Vitamin E", "amount": "1"}, {"name": "Mica", "amount": "0.5", "colorant": true}, {"name": "Peppermint Oil", "amount": "1.5"}],
+     "warnings": "For external use only. Patch test before use."},
+    {"name": "Whipped Shea Body Butter", "size": "8", "unit": "oz", "ingredientsText": "Ingredients: Shea Butter, Coconut Oil, Fragrance"},
+    {"name": "", "size": "x", "unit": "g", "ingredients": []}
+  ]
+}

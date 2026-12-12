@@ -1,0 +1,3 @@
+Order ID,Order Substatus,Seller SKU,Product Name,Variation,Quantity,Recipient,Detail Address,City,State,Zipcode
+Platform unique order ID.,Status,SKU,Name,Var,Qty,Name,Address,City,State,Zip
+5770,To ship,RMO-4,Rosemary Mint Hair Oil,4 oz,1,J*** S***,1** M*** St,D***,TX,75***

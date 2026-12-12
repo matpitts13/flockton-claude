@@ -1,0 +1,8 @@
+graphify-out/
+node_modules/
+__pycache__/
+*.pyc
+test/output/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+{
+  "name": "flockton",
+  "displayName": "Flockton Seller Tools",
+  "version": "0.1.0",
+  "description": "Free tools for small online sellers: packing slips from any order export, two shipping labels per sheet, barcode labels, FDA-order cosmetic ingredient labels, thank-you stickers, white-background product photos, and a Schedule C expense report. Everything runs locally; nothing is uploaded.",
+  "author": { "name": "Flockton", "url": "https://flock-ton.ravenburst.com" },
+  "homepage": "https://flock-ton.ravenburst.com",
+  "repository": "https://github.com/matpitts13/flockton-claude",
+  "license": "MIT",
+  "keywords": ["etsy", "tiktok-shop", "ebay", "shopify", "packing-slips", "shipping-labels", "barcodes", "cosmetic-labels", "small-business"]
+}

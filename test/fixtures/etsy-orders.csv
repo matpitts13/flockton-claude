@@ -1,0 +1,4 @@
+Sale Date,Order ID,Buyer,Item Name,Quantity,Variations,SKU,Ship Name,Ship Address1,Ship Address2,Ship City,Ship State,Ship Zipcode,Ship Country,Transaction ID,Listing ID,Buyer Message
+11/18/2026 9:14:02 AM,3001,jane_d,Rosemary Mint Hair Oil,2,"Size:4 oz,Scent:Mint",RMO-4,Jane Doe,12 Elm St,Apt 4,Austin,TX,78701,United States,1,9,Please gift wrap!
+11/18/2026 9:14:02 AM,3001,jane_d,Whipped Shea Body Butter,1,Scent:Lavender,WSB-LAV,Jane Doe,12 Elm St,Apt 4,Austin,TX,78701,United States,2,8,
+11/19/2026,3002,bob_s,Café Gift Set – Deluxe,1,,GIFT-1,Bob Smith,9 Oak Rd,,Reno,NV,89501,United States,3,7,
